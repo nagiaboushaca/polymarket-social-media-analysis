@@ -32,7 +32,7 @@
   "negRisk": true,
   "negRiskMarketID": "0xe3b1bc389210504ebcb9cffe4b0ed06ccac50561e0f24abb6379984cec030f00",
   "negRiskFeeBips": 0,
-  "commentCount": 142825,
+  "commentCount": 142826,
   "markets": [
     {
       "id": "253591",
@@ -106,17 +106,6 @@
       "cyom": false,
       "pagerDutyNotificationEnabled": false,
       "approved": true,
-      "clobRewards": [
-        {
-          "id": "442",
-          "conditionId": "0xdd22472e552920b8438158ea7238bfadfa4f736aa4cee91a6b86c39ead110917",
-          "assetAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
-          "rewardsAmount": 0,
-          "rewardsDailyRate": 1000,
-          "startDate": "2024-04-05",
-          "endDate": "2500-12-31"
-        }
-      ],
       "rewardsMinSize": 200,
       "rewardsMaxSpread": 1.5,
       "spread": 0.001,
@@ -326,17 +315,6 @@
       "cyom": false,
       "pagerDutyNotificationEnabled": false,
       "approved": true,
-      "clobRewards": [
-        {
-          "id": "451",
-          "conditionId": "0xced9f9d90c94db9f1e1dbd7d9fba82fe4fa7431c0d4e91e28896c8ac2d6acadd",
-          "assetAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
-          "rewardsAmount": 0,
-          "rewardsDailyRate": 5,
-          "startDate": "2024-04-05",
-          "endDate": "2500-12-31"
-        }
-      ],
       "rewardsMinSize": 200,
       "rewardsMaxSpread": 3.5,
       "spread": 0.001,
@@ -527,17 +505,6 @@
       "cyom": false,
       "pagerDutyNotificationEnabled": false,
       "approved": true,
-      "clobRewards": [
-        {
-          "id": "444",
-          "conditionId": "0x7da35195ac3c7bf167f88ab0c27067a99020e36de67d39968b71d9debcdd925e",
-          "assetAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
-          "rewardsAmount": 0,
-          "rewardsDailyRate": 20,
-          "startDate": "2024-04-05",
-          "endDate": "2500-12-31"
-        }
-      ],
       "rewardsMinSize": 200,
       "rewardsMaxSpread": 3.5,
       "spread": 0.001,
@@ -823,17 +790,6 @@
       "cyom": false,
       "pagerDutyNotificationEnabled": false,
       "approved": true,
-      "clobRewards": [
-        {
-          "id": "448",
-          "conditionId": "0xc6485bb7ea46d7bb89beb9c91e7572ecfc72a6273789496f78bc5e989e4d1638",
-          "assetAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
-          "rewardsAmount": 0,
-          "rewardsDailyRate": 1000,
-          "startDate": "2024-04-05",
-          "endDate": "2500-12-31"
-        }
-      ],
       "rewardsMinSize": 200,
       "rewardsMaxSpread": 1.5,
       "spread": 0.001,
@@ -933,6 +889,17 @@
       "cyom": false,
       "pagerDutyNotificationEnabled": false,
       "approved": true,
+      "clobRewards": [
+        {
+          "id": "443",
+          "conditionId": "0xf6106065ec5d5dae7eca350be64e5246ae331b35937ea55b64152f65fbc0b37f",
+          "assetAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+          "rewardsAmount": 0,
+          "rewardsDailyRate": 5,
+          "startDate": "2024-04-05",
+          "endDate": "2500-12-31"
+        }
+      ],
       "rewardsMinSize": 200,
       "rewardsMaxSpread": 3.5,
       "spread": 0.001,
@@ -1693,17 +1660,6 @@
       "cyom": false,
       "pagerDutyNotificationEnabled": false,
       "approved": true,
-      "clobRewards": [
-        {
-          "id": "452",
-          "conditionId": "0x63634b4e14297a748923f86dca4fa0c6c659db0f5fadeeb8e419e48e20759c34",
-          "assetAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
-          "rewardsAmount": 0,
-          "rewardsDailyRate": 5,
-          "startDate": "2024-04-05",
-          "endDate": "2500-12-31"
-        }
-      ],
       "rewardsMinSize": 200,
       "rewardsMaxSpread": 3.5,
       "spread": 0.001,
